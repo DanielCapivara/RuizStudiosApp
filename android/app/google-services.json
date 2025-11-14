@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "242345899781",
+    "project_id": "ruizstudios-c14a7",
+    "storage_bucket": "ruizstudios-c14a7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:242345899781:android:afce70b05956e05e7da96c",
+        "android_client_info": {
+          "package_name": "com.ruizstudios"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "242345899781-kn3pldfbo3esv3qnngnee1msh530cd77.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB4mutJe8p6Jk_roy7Mua0776BMydA8zrg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "242345899781-kn3pldfbo3esv3qnngnee1msh530cd77.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
